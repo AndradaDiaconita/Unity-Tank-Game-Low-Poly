@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Player\\TankMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\Player\\TankMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Bullets\\CannonBullets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\Bullets\\CannonBullets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Bullets\\MachineGunBullets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\Bullets\\MachineGunBullets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Enemy\\CannonEnemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\Enemy\\CannonEnemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Enemy\\EnemyTank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\Enemy\\EnemyTank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Player\\Cannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\Player\\Cannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Bullets\\MissileBullets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\Bullets\\MissileBullets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Bullets\\ParticleEffectController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\Bullets\\ParticleEffectController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TankMovement.cs",
+              "DocumentMoniker": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Player\\TankMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Player\\TankMovement.cs",
+              "ToolTip": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Player\\TankMovement.cs",
+              "RelativeToolTip": "Assets\\Script\\Player\\TankMovement.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAAwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T02:42:30.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cannon.cs",
+              "DocumentMoniker": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Player\\Cannon.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Player\\Cannon.cs",
+              "ToolTip": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Player\\Cannon.cs",
+              "RelativeToolTip": "Assets\\Script\\Player\\Cannon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T02:16:09.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ParticleEffectController.cs",
+              "DocumentMoniker": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Bullets\\ParticleEffectController.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Bullets\\ParticleEffectController.cs",
+              "ToolTip": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Bullets\\ParticleEffectController.cs",
+              "RelativeToolTip": "Assets\\Script\\Bullets\\ParticleEffectController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T02:12:41.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MissileBullets.cs",
+              "DocumentMoniker": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Bullets\\MissileBullets.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Bullets\\MissileBullets.cs",
+              "ToolTip": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Bullets\\MissileBullets.cs",
+              "RelativeToolTip": "Assets\\Script\\Bullets\\MissileBullets.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T02:12:40.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MachineGunBullets.cs",
+              "DocumentMoniker": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Bullets\\MachineGunBullets.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Bullets\\MachineGunBullets.cs",
+              "ToolTip": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Bullets\\MachineGunBullets.cs",
+              "RelativeToolTip": "Assets\\Script\\Bullets\\MachineGunBullets.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T02:12:37.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CannonBullets.cs",
+              "DocumentMoniker": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Bullets\\CannonBullets.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Bullets\\CannonBullets.cs",
+              "ToolTip": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Bullets\\CannonBullets.cs",
+              "RelativeToolTip": "Assets\\Script\\Bullets\\CannonBullets.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAD8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T02:12:01.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EnemyTank.cs",
+              "DocumentMoniker": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Enemy\\EnemyTank.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Enemy\\EnemyTank.cs",
+              "ToolTip": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Enemy\\EnemyTank.cs",
+              "RelativeToolTip": "Assets\\Script\\Enemy\\EnemyTank.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T02:09:01.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CannonEnemy.cs",
+              "DocumentMoniker": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Enemy\\CannonEnemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Enemy\\CannonEnemy.cs",
+              "ToolTip": "C:\\Users\\andra\\Downloads\\Comp376_W24_A3_Small\\Comp376_W24_A3\\Assets\\Script\\Enemy\\CannonEnemy.cs",
+              "RelativeToolTip": "Assets\\Script\\Enemy\\CannonEnemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T21:52:41.88Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
